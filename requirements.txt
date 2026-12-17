@@ -1,0 +1,5 @@
+pymupdf>=1.24
+numpy
+python-dotenv
+sentence-transformers   # lokala embeddings (laddar ned en modell första gången)
+anthropic               # Claude Haiku via API (kräver ANTHROPIC_API_KEY)
